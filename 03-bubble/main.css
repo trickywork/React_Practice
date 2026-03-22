@@ -1,0 +1,17 @@
+#grandparent {
+  height: 400px;
+  width: 400px;
+  background-color: lightgray;
+}
+
+#parent {
+  height: 200px;
+  width: 200px;
+  background-color: lightpink;
+}
+
+#child {
+  height: 100px;
+  width: 100px;
+  background-color: lightblue;
+}
